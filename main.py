@@ -6,7 +6,7 @@ print(res7)
 #2 - misol
 roy8 = [1, 2, 3, 4, 5]
 res8 = list(map(lambda son: son ** 3, roy8))
-print(res5)
+print(res8)
 
 #3 - misol
 roy9 = ["tom", "bob", "ella", "smile"]
